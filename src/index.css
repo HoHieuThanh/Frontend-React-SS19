@@ -1,0 +1,34 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 20px 0;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+}
+
+.light-theme {
+  background-color: white;
+  color: black;
+}
+
+.dark-theme {
+  background-color: #222;
+  color: white;
+}
+
+.dark-theme button {
+  background-color: #444;
+  color: white;
+}
+
+.light-theme button {
+  background-color: black;
+  color: white;
+}
